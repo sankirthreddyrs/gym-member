@@ -1,0 +1,10 @@
+[theme]
+base = "dark"
+backgroundColor = "#141716"
+secondaryBackgroundColor = "#1C201F"
+primaryColor = "#3FA37C"
+textColor = "#E8ECEA"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+
+[client]
+toolbarMode = "minimal"
